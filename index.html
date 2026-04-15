@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zarina Someshwar Kharkate - Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #fcefee, #e8f6f3, #fdf6e3);
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 2rem;
+      background-color: rgba(255, 255, 255, 0.7);
+      border-bottom: 3px solid #d8bfd8;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      color: #6a5acd;
+    }
+    header p {
+      font-style: italic;
+      color: #444;
+    }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #4682b4;
+      border-bottom: 2px solid #add8e6;
+      padding-bottom: 0.5rem;
+    }
+    .skills, .languages, .interest {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .skill, .language, .interest {
+      background: #fff;
+      border: 2px solid #d8bfd8;
+      border-radius: 10px;
+      padding: 1rem;
+      flex: 1 1 200px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .skill:hover, .language:hover, .interest:hover {
+      transform: scale(1.05);
+      background-color: #f0f8ff;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: rgba(255, 255, 255, 0.7);
+      border-top: 3px solid #d8bfd8;
+      font-size: 0.9rem;
+    }
+    .contact {
+      background: #fffaf0;
+      border: 2px dashed #dda0dd;
+      padding: 1rem;
+      border-radius: 10px;
+      margin-top: 1rem;
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Zarina Someshwar Kharkate</h1>
+    <p class="artistic">First Year B.Tech Student at MITAOE</p>
+    <p>Location: Alandi | Phone: 8055299454</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      Hi, I’m Zarina, a passionate learner pursuing my first year of B.Tech at MITAOE. 
+      I love coding, and I’m equally drawn to art, dance, and music. 
+      I’m on a journey to grow as a creative technologist and I’m seeking inspiring entrepreneurs to guide me along the way.
+    </p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">C (Basic)</div>
+      <div class="skill">Python (Basic)</div>
+      <div class="skill">Java (Basic)</div>
+      <div class="skill">Website Making</div>
+      <div class="skill">Time Management</div>
+      <div class="skill">Problem Solving</div>
+      <div class="skill">Good Communication</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <div class="languages">
+      <div class="language">German (Basic)</div>
+      <div class="language">Hindi</div>
+      <div class="language">Marathi</div>
+      <div class="language">English</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Interests</h2>
+    <div class="Interests">
+      <div class="interest">Mathematics</div>
+      <div class="interest">Coding</div>
+      <div class="interest">Reading Books</div>
+      <div class="interest">Technology applications in biological programs</div>
+      <div class="interest">Gaming technology</div>
+      <div class="interest">Sports</div>
+      <div class="interest">Learning new Languages</div>
+      <div class="interest">Art</div>
+      <div class="interest">Dance</div>
+      <div class="interest">Music</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>My goal is to explore technology and I'm interested in it for career because I want to use my skills and knowledge to solve the problems. If you are an inspiring entrepreneur and would like to guide me, feel free to reach out!</p>
+      <p><strong>Phone:</strong> 8055299454 </p>
+      <p><strong>Location:</strong> Alandi</p>
+      <p><strong>Email:</strong> 202501070137@mitaoe.ac.in</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Zarina Someshwar Kharkate</p>
+  </footer>
+
+  <script>
+    // Simple artistic animation
+    document.querySelectorAll('.skill, .language').forEach(item => {
+      item.addEventListener('mouseover', () => {
+        item.style.boxShadow = "0 0 15px rgba(100, 149, 237, 0.7)";
+      });
+      item.addEventListener('mouseout', () => {
+        item.style.boxShadow = "none";
+      });
+    });
+  </script>
+</body>
+</html>
